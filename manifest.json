@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Case Layer",
+  "version": "1.0.0",
+  "description": "Group tabs into tasks, reopen a task in one click, sync each task to a Notion database, and summarize a task's pages with an LLM.",
+  "action": { "default_popup": "popup.html", "default_title": "Case Layer" },
+  "background": { "service_worker": "dist/background.js", "type": "module" },
+  "options_page": "options.html",
+  "permissions": ["tabs", "tabGroups", "storage", "scripting"],
+  "host_permissions": ["https://api.notion.com/*", "https://api.anthropic.com/*"],
+  "optional_host_permissions": ["<all_urls>"]
+}

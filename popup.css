@@ -1,0 +1,35 @@
+:root { --fg: #1f1f1f; --muted: #6b6b6b; --line: #e3e3e3; --accent: #2b59c3; --bg: #fff; }
+* { box-sizing: border-box; }
+body { width: 380px; margin: 0; padding: 12px 14px 14px; font: 13px/1.4 -apple-system, system-ui, sans-serif; color: var(--fg); background: var(--bg); }
+header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 10px; }
+h1 { font-size: 15px; margin: 0; }
+h2 { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 14px 0 6px; }
+a { color: var(--accent); text-decoration: none; }
+.muted { color: var(--muted); }
+.row { display: flex; gap: 6px; align-items: center; justify-content: space-between; }
+.buttons { justify-content: flex-start; flex-wrap: wrap; margin-top: 8px; }
+input[type=text], textarea, select { font: inherit; border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px; }
+input[type=text], textarea { width: 100%; }
+textarea { resize: vertical; }
+button { font: inherit; border: 1px solid var(--line); background: #f7f7f7; border-radius: 6px; padding: 5px 10px; cursor: pointer; }
+button:hover { background: #efefef; }
+button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+button.danger { color: #b3261e; }
+button.link { border: none; background: none; padding: 0; color: var(--accent); }
+button:disabled { opacity: .5; cursor: default; }
+#new-task { display: flex; gap: 6px; margin-bottom: 8px; }
+ul { list-style: none; margin: 0; padding: 0; }
+#tasks li { display: flex; align-items: center; gap: 8px; padding: 8px 6px; border-bottom: 1px solid var(--line); cursor: pointer; }
+#tasks li:hover { background: #fafafa; }
+#tasks .name { flex: 1; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pill { font-size: 11px; border-radius: 10px; padding: 1px 7px; background: #eef1f8; color: #34446d; }
+.pill.waiting { background: #fff4de; color: #7a5300; }
+.pill.done { background: #e9f5ec; color: #1e6b34; }
+.open-dot { width: 7px; height: 7px; border-radius: 50%; background: #2e9d4f; }
+#task-name { font-weight: 600; font-size: 14px; margin-top: 8px; }
+#tabs li { display: flex; gap: 6px; align-items: center; padding: 3px 0; }
+#tabs a { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#tabs button { border: none; background: none; color: var(--muted); padding: 0 4px; }
+#suggestion { border: 1px solid var(--line); border-radius: 8px; padding: 0 10px 10px; margin-top: 10px; background: #fbfcff; }
+#message { min-height: 1.4em; margin: 10px 0 0; }
+#message.error { color: #b3261e; }

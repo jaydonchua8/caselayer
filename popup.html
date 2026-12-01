@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Case Layer</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>Case Layer</h1>
+    <a id="settings-link" href="options.html" target="_blank">Settings</a>
+  </header>
+
+  <section id="list-view">
+    <form id="new-task">
+      <input id="new-name" type="text" maxlength="80" placeholder="New task, e.g. Notion application" autocomplete="off">
+      <button type="submit">Add</button>
+    </form>
+    <ul id="tasks"></ul>
+    <p id="empty" class="muted" hidden>No tasks yet. Name one above, then add the tabs that belong to it.</p>
+  </section>
+
+  <section id="detail-view" hidden>
+    <div class="row">
+      <button id="back" class="link">&larr; All tasks</button>
+      <select id="status">
+        <option value="active">Active</option>
+        <option value="waiting">Waiting</option>
+        <option value="done">Done</option>
+      </select>
+    </div>
+    <input id="task-name" type="text" maxlength="80" aria-label="Task name">
+    <div class="row buttons">
+      <button id="open-task" class="primary">Open task</button>
+      <button id="add-current">Add this tab</button>
+      <button id="add-window">Add all tabs</button>
+    </div>
+    <h2>Tabs <span id="tab-count" class="muted"></span></h2>
+    <ul id="tabs"></ul>
+    <h2>Notes</h2>
+    <textarea id="notes" rows="3" placeholder="Anything you want to remember for this task"></textarea>
+    <div id="summary-box" hidden>
+      <h2>Summary</h2>
+      <p id="summary"></p>
+    </div>
+    <div id="suggestion" hidden>
+      <h2>Suggested summary</h2>
+      <p id="sugg-summary"></p>
+      <p><strong>Next step:</strong> <span id="sugg-next"></span></p>
+      <div class="row buttons">
+        <button id="sugg-save" class="primary">Save to task</button>
+        <button id="sugg-discard">Discard</button>
+      </div>
+    </div>
+    <div class="row buttons">
+      <button id="summarize">Summarize pages</button>
+      <button id="sync">Sync to Notion</button>
+      <button id="delete" class="danger">Delete</button>
+    </div>
+    <p id="sync-info" class="muted"></p>
+  </section>
+
+  <p id="message" role="status"></p>
+  <script type="module" src="dist/popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "name": "caselayer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Chrome extension that groups tabs into tasks and syncs them to Notion",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "tsc -p tsconfig.json && node --test test/*.test.js",
+    "e2e": "npm run build && python3 e2e/run_e2e.py"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
